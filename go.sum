@@ -2,8 +2,8 @@ github.com/a2aproject/a2a-go/v2 v2.8.0 h1:RmZBANuY8P9Pm1dfZ8gCY2yHAuVO7OnTFw8/kO
 github.com/a2aproject/a2a-go/v2 v2.8.0/go.mod h1:UrxIRm1qmHm1kDoEk5PXRHc+4WGw0OEnZFuavMOH+24=
 github.com/gfx-labs/acphost v0.29.0 h1:9G4I0ByV74332Je2HRWdUaneaA5WAlHKWWOY9ltEM0k=
 github.com/gfx-labs/acphost v0.29.0/go.mod h1:fzca2xxY7T0Qy2cG9BjdglN75NnWpy2xpqlPw9KreNM=
-github.com/gfx-labs/go-acp v0.3.0 h1:yWoNfJiCuKcsK6y5kTVdBT3X0+h0EQpEiHohYFRXuV4=
-github.com/gfx-labs/go-acp v0.3.0/go.mod h1:1ubeHyr60iEHpRUyjUSzmhCiGJJ2KcyRXJwEGH4yPOY=
+github.com/gfx-labs/go-acp v0.4.0 h1:JD0xs9JDlAlItBuWgSseQZsNAneStXsLJPmWruwu8Vw=
+github.com/gfx-labs/go-acp v0.4.0/go.mod h1:1ubeHyr60iEHpRUyjUSzmhCiGJJ2KcyRXJwEGH4yPOY=
 github.com/godbus/dbus/v5 v5.2.4 h1:F2gUCy++NMIxGmo9J+z5le/+ZC8W1OgeR51P4i9ZB/U=
 github.com/godbus/dbus/v5 v5.2.4/go.mod h1:3AAv2+hPq5rdnr5txxxRwiGjPXamgoIHgz9FPBfOp3c=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=

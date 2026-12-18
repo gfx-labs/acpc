@@ -206,8 +206,10 @@ func (q v2Requests) SessionUpdate(context.Context, acp2.UpdateSessionNotificatio
 func (q v2Requests) RequestPermission(_ context.Context, p acp2.RequestPermissionRequest) (acp2.RequestPermissionResponse, error) {
 	q.r.l.grew()
 	ask := Permission{Title: p.Title}
-	if p.Subject != nil && p.Subject.ToolCall != nil && p.Subject.ToolCall.ToolCall.Kind != nil {
-		ask.Kind = string(*p.Subject.ToolCall.ToolCall.Kind)
+	if p.Subject != nil && p.Subject.ToolCall != nil {
+		if kind, ok := p.Subject.ToolCall.ToolCall.Kind.Value(); ok {
+			ask.Kind = string(kind)
+		}
 	}
 	for _, o := range p.Options {
 		ask.Options = append(ask.Options, PermissionOption{ID: string(o.OptionId), Kind: string(o.Kind), Name: o.Name})
