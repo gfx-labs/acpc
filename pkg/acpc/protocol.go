@@ -225,6 +225,10 @@ func (q v2Requests) CompleteElicitation(context.Context, acp2.CompleteElicitatio
 	return nil
 }
 
+func (q v2Requests) AuthStatusUpdate(context.Context, acp2.AuthStatusUpdateNotification) error {
+	return nil
+}
+
 func (q v2Requests) CreateElicitation(context.Context, acp2.CreateElicitationRequest) (acp2.CreateElicitationResponse, error) {
 	return acp2.CreateElicitationResponse{}, acp2.NewMethodNotFound(acp2.ClientMethodElicitationCreate)
 }
